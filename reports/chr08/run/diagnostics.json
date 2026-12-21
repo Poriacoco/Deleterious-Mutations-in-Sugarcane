@@ -1,0 +1,25 @@
+{
+  "n": 390,
+  "sites": 644671,
+  "pairs": 75855,
+  "shared_min": 303118,
+  "shared_median": 493096.0,
+  "shared_max": 575669,
+  "positive_axes": 388,
+  "negative_axes": 1,
+  "negative_abs_fraction": 0.00101897028431878,
+  "GOF_2D_absolute": 0.6170681761368262,
+  "GOF_2D_positive": 0.6176975916273899,
+  "PCo1_positive": 0.5829392762448656,
+  "PCo2_positive": 0.03475831538252423,
+  "correlations": {
+    "PCo1": {
+      "missing": 0.6292856530883686,
+      "depth": -0.246918191830708
+    },
+    "PCo2": {
+      "missing": 0.3416689466837535,
+      "depth": -0.35579600312870135
+    }
+  }
+}
