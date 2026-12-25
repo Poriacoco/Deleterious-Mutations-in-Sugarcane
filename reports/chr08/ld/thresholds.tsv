@@ -1,0 +1,13 @@
+Dataset	Panel	Group	BP_at_0.2	BP_at_0.1
+SNP	own	Sh	120.14	1605.31
+SNP	own	So	338.94	12012.8
+SNP	own	Ss	341.38	3152.63
+SNP	shared	Sh	575.13	4452.74
+SNP	shared	So	1995.4	13429.32
+SNP	shared	Ss	721.92	4050.59
+ALL	own	Sh	124.56	1321.92
+ALL	own	So	333.45	11104.0
+ALL	own	Ss	323.37	2706.15
+ALL	shared	Sh	602.72	4051.92
+ALL	shared	So	1875.17	12105.89
+ALL	shared	Ss	726.22	3851.96

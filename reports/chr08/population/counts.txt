@@ -1,0 +1,2 @@
+rows=1859255 types=1530235,296798,25825,6397 step01=644355 So_pc=486375 Ss_pc=414947 xp_pre=1022277
+valid=571173097 dp!=sumAD=11894 ALTdiff=884 raw_rounded_total_not8=1296
