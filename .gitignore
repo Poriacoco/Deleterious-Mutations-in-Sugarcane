@@ -3,3 +3,25 @@
 /tmp/
 /results/
 /logs/
+
+# Locally generated files and individual calls
+__pycache__/
+*.py[cod]
+*.o
+*.so
+.Rhistory
+.RData
+.Rproj.user/
+slurm-*.out
+slurm-*.err
+*.bcf
+*.vcf
+*.vcf.gz
+*.bcf.csi
+*.vcf.gz.tbi
+*.vcf.gz.csi
+*.bam
+*.cram
+*.fastq.gz
+*.fq.gz
+/reports/chr08/population/index.html

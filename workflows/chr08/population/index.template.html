@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Chr08 · 甘蔗群体遗传结果</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#17354c;background:#f2f6f8;font-variant-numeric:tabular-nums}main,header>div{max-width:1280px;margin:auto;padding:24px 3%}header{background:#12344b;color:white}header p{color:#b9d8e6;margin:4px 0}h1,h2,h3{line-height:1.35;margin:.35em 0}h1{font-size:clamp(24px,4vw,36px)}h2{font-size:21px}h3{font-size:17px}a{color:#086a74}nav{display:flex;gap:14px;flex-wrap:wrap}nav a{color:#a7eee4;text-decoration:none;padding-top:12px}.muted,small{color:#506a79}section,.card{background:white;border:1px solid #dae5e9;border-radius:12px;padding:20px;margin:0 0 20px}.cards{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}.card strong{color:#086c68;display:block;font-size:23px}.card{padding:16px}button,select,input{font:inherit;max-width:100%;padding:6px 10px;background:#fff;color:#14475e;border:1px solid #b9d1dc;border-radius:6px}button,select,summary{cursor:pointer}button:hover,button.on{background:#116765;color:#fff}button:disabled{opacity:.45;cursor:auto}:focus-visible{outline:3px solid #d49739}button:disabled:hover{background:#fff;color:#14475e}.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}td,th{text-align:right;padding:6px 9px;border-bottom:1px solid #dae5ea}th{font-weight:600;background:#f0f5f7}td:first-child,th:first-child{text-align:left}tr.sel{background:#e1f3f0}tbody tr[data-id]{cursor:pointer}tbody tr[data-id]:hover{background:#edf6f8}td.neg{color:#057468;font-weight:650}td.pos{color:#ae5214}td.na{color:#98a4a7}.scroll{overflow:auto}#detail{padding:14px;border-left:4px solid #18857d;background:#f3f9f9;margin:12px 0}.note{border-left:4px solid #d69a37;padding:9px 14px;background:#fcf8ee}#pages{justify-content:space-between}img{width:100%;height:auto}figure{margin:0}figcaption{padding:10px 0}details{padding:6px 0}summary{font-weight:650}#status{font-size:14px}p{margin:.55em 0}.num{font-weight:650;color:#075d60}.tab{padding:8px 16px}#fail{color:#a74021}footer{color:#586d7b}#detail p{margin:4px 0}#detail strong{color:#066761}#detail span{display:inline-block;padding-right:20px}#wtable td:first-child button{font-size:13px;padding:2px 7px}
+@media(max-width:820px){.cards{grid-template-columns:repeat(2,1fr);gap:6px;margin-bottom:12px}.card{margin:0}.card strong{font-size:18px}section{padding:12px}body{font-size:14px}}
+@media print{.bar,nav,#wtable,#pages,#browser,.tabs{display:none}figure[hidden]{display:block}figure{break-before:page}section{border:none}body{background:white}header{background:white;color:#143549}header p{color:#506a79}}
+</style>
+<header><div><p>Saccharum　/　Chr08　·　62,755,067 bp</p><h1>甘蔗群体遗传分析</h1>
+<p>Sh 栽培杂交种 237　·　So 热带种 49　·　Ss 野生种 103　｜　全部双等位变异　｜　排除 Srob</p>
+<nav><a href="#figures">四步结果图</a><a href="#browser">50 kb 窗口查询</a><a href="#notes">计算与限制</a></nav></div></header>
+<main>
+<div class="cards">
+<div class="card"><small>06　图变异事件 π</small><strong>Sh ＞ So ＞ Ss</strong>三组共同高检出时排序一致</div>
+<div class="card"><small>07　最高 GenWin W</small><strong>38.90</strong>24.628–24.665 Mb，So 相对 Ss</div>
+<div class="card"><small>09　两种口径均偏向 Ss</small><strong>149 / 1,135</strong>可比窗口，不能据此推算祖源比例</div>
+<div class="card"><small>10　pcadapt 离群事件</small><strong>So 36　Ss 1,306</strong>两组独立检验，无相同离群记录</div></div>
+<section id="figures"><h2>四步结果图</h2>
+<div class="bar tabs" id="tabs"></div>
+<div id="panels">@@FIGS@@</div>
+</section>
+<section id="browser"><h2>按 50 kb 查看同一区段</h2>
+<p class="muted">输入 1 起始的碱基坐标，或选择示例。表格使用 0 起始、右端不包含的 BED 区间。点击区间可查看各步不同的标记支持数。</p>
+<div class="bar"><form id="search"><input id="position" aria-label="坐标 bp" type="number" min="1" max="62755067" step="1" value="14050001" required> <button>定位 bp</button></form>
+<button data-p="24639798">GenWin 最高区间内的峰</button><button data-p="25561798">XP-CLR 最高单点</button><button data-p="14050001">Δ 两次均为负</button><button data-p="52900001">Δ 变号示例</button><button data-p="37341773">Ss 最低 P 值</button></div>
+<div id="detail" aria-live="polite"></div>
+<div class="bar">
+<select id="filter" aria-label="方向筛选"><option value="">全部窗口</option><option value="negative_both">两次 Δ 均为负</option><option value="positive_both">两次 Δ 均为正</option><option value="switch">两次 Δ 变号</option><option value="no_common80">对照无数据</option><option value="missing">主分析无数据</option></select>
+<select id="sort" aria-label="排序"><option value="Start">按位置</option><option value="Delta">主分析 Δ 从低到高</option><option value="-XP_max">XP-CLR 最大值从高到低</option><option value="-Fst8_So_Ss">So / Ss FST 从高到低</option><option value="-So_outliers">So 离群数从高到低</option><option value="-Ss_outliers">Ss 离群数从高到低</option></select>
+<label><input type="checkbox" id="supported"> 两次 Δ 各至少 100 条记录</label>
+<button id="reset">重置</button><span id="status"></span></div>
+<div class="scroll"><table id="wtable"><thead><tr><th>Chr08 · Mb</th><th>Δ 记录数</th><th>主分析 Δ</th><th>对照 Δ</th><th>So / Ss FST</th><th>XP-CLR 峰</th><th>So 离群</th><th>Ss 离群</th></tr></thead><tbody id="list"></tbody></table></div>
+<div class="bar" id="pages"><button id="back">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+<small>负值表示该窗口 Sh 相对接近 Ss，正值表示相对接近 So。缺失用「—」表示。XP-CLR 峰按网格位置归入窗口，排除程序强制置零的网格。100 条记录仅供浏览筛选。</small><p id="fail"></p></section>
+<section id="notes"><h2>计算与限制</h2>
+<p class="note">所有结果仅适用于 Chr08 和当前图分型。每条记录计一次，Indel 与 MNP 均按事件计数。现有 BCF 未提供全碱基可检测分母，不宜将 π 或 Dxy 解释为每碱基差异。</p>
+<p><b>06</b>　统一为八份剂量，组内 π 按可用拷贝对数加权，Hudson FST 汇总分子与分母后取比值。另以连续 AD 比例计算不同个体间的差异。表内 50 kb 结果由五个不重叠的 10 kb 子区间聚合，保留原始计数。</p>
+<p><b>07</b>　均匀图谱 1 cM/Mb，按 AD 拟二倍化，种子 0。So 为目标，Ss 为参照，两组检出率均 ≥80%。每 1 kb 放置网格，搜索范围左右各 250 kb，最多 100 个标记。最大标记间隙处原软件强制赋零。峰点可能远离实际变异。</p>
+<p><b>09</b>　全体检出率 ≥60%，等权 ALT 比例 5%–95%。Δ = Dxy(Ss,Sh) − Dxy(So,Sh)。对照在主清单内额外要求三组各自检出率 ≥80%。Δ 只用于筛查相对亲近程度，不能独立确定渗入方向或比例。</p>
+<p><b>10</b>　按原脚本保留 So 至少 27 份、Ss 至少 57 份有效的组内常见位点。使用支持 0–8 剂量的本地 pcadapt 适配版。K=20 使用内部 LD 筛选，K=3 检验可变位点。Ss 的 PC3 有 53.5% 坐标平方来自一个样本，离群数需谨慎解释。</p></section>
+<footer>本页内嵌四幅结果图及 1,256 个窗口，可离线使用。精确数值和方法见同目录的 TSV 与 README.md。</footer>
+</main>
+<script>
+
+'use strict';
+const rows=@@ROWS@@;
+const $=id=>document.getElementById(id);
+const sign={negative_both:'两次均偏向 Ss',positive_both:'两次均偏向 So',switch:'两次 Δ 变号',no_common80:'对照无数据',missing:'主分析无数据'};
+function num(v,p=4){return v===null?'—':v.toFixed(p)}
+function range(r){return num(r.Start/1e6,2)+'–'+num(r.End/1e6,r.End===62755067?6:2)}
+const panels=[...document.querySelectorAll('figure')];
+const titles=['06　π 与 FST','07　XP-CLR','09　ΔDxy','10　pcadapt'];
+function tab(i){panels.forEach((p,k)=>{p.hidden=k!==i;$('t'+k).className=k===i?'tab on':'tab';$('t'+k).setAttribute('aria-pressed',i===k)})}
+titles.forEach((t,i)=>{const btn=document.createElement('button');btn.textContent=t;btn.id='t'+i;btn.onclick=()=>tab(i);$('tabs').appendChild(btn)});
+tab(0);
+let selected=281,page=0,view=rows.slice();
+const N=15;
+function show(id){
+ selected=id;
+ const r=rows[id];
+ const group=['Sh','So','Ss'];
+ const vs=(a,b)=>num(a)+' / '+num(b);
+ $('detail').innerHTML='<h3>Chr08　'+range(r)+' Mb　·　'+sign[r.DxyStatus]+'</h3>'+
+ '<p><span><b>06</b>　π（Sh / So / Ss） '+group.map(g=>num(r['Pi8_'+g])).join(' / ')+'</span><span>So / Ss FST　'+num(r.Fst8_So_Ss)+'　对照 '+num(r.Fst8_So_Ss_80)+'</span><span>事件数 '+r.PiMarkers+'　对照 '+r.PiMarkers_80+'</span></p>'+
+ '<p><span><b>07</b>　XP-CLR 峰 '+num(r.XP_max,2)+'　均值 '+num(r.XP_mean,2)+'</span><span>区间内标记 '+r.XP_anchors+'</span><span>有效网格 '+r.XP_valid_grids+'　强制赋零 '+r.XP_masked_grids+'</span></p>'+
+ '<p><span><b>09</b>　Dxy（Ss–Sh / So–Sh） '+vs(r.Dxy_Ss_Sh,r.Dxy_So_Sh)+'</span><span><strong>Δ '+num(r.Delta)+'　对照 '+num(r.Delta_common80)+'</strong></span><span>事件数 '+r.Events+'　对照 '+r.Events_common80+'</span></p>'+
+ '<p><b>10</b>　离群事件　So '+r.So_outliers+'　Ss '+r.Ss_outliers+'</p>';
+}
+function render(){
+ const pages=Math.ceil(view.length/N);
+ page=Math.min(Math.max(0,page),Math.max(0,pages-1));
+ $('page').textContent=pages?(page+1)+' / '+pages:'无匹配窗口';
+ $('status').textContent=view.length+' 个窗口';
+ $('back').disabled=page===0;$('next').disabled=page>=pages-1;
+ $('list').innerHTML=view.slice(page*N,(page+1)*N).map(r=>{
+   const id=r.Start/50000;
+   return '<tr data-id="'+id+'" class="'+(id===selected?'sel':'')+'"><td><button>'+range(r)+'</button></td><td>'+r.Events+'</td>'+['Delta','Delta_common80','Fst8_So_Ss','XP_max','So_outliers','Ss_outliers'].map((k,i)=>{
+      const v=r[k],style=v===null?'na':i<2?(v<0?'neg':'pos'):'';
+      return '<td class="'+style+'">'+num(v,i<3?4:i===3?2:0)+'</td>';
+   }).join('')+'</tr>';
+ }).join('');
+}
+function filter(){
+ const kind=$('filter').value,key=$('sort').value, field=key.replace(/^-/,'');
+ view=rows.filter(r=>(!kind||r.DxyStatus===kind)&&(!$('supported').checked||Math.min(r.Events,r.Events_common80)>=100));
+ view.sort((a,b)=>{if(a[field]===null)return b[field]===null?0:1;if(b[field]===null)return -1;return (key.startsWith('-')?-1:1)*(a[field]-b[field])||a.Start-b.Start});
+ page=0;
+ if(view.length)show(view[0].Start/50000);else $('detail').textContent='没有符合条件的窗口，请调整筛选。';
+ render();
+}
+function locate(bp){
+ if(!Number.isInteger(bp)||bp<1||bp>62755067)return;
+ $('filter').value='';$('sort').value='Start';$('supported').checked=false;
+ view=rows.slice();$('position').value=bp;
+ show(Math.floor((bp-1)/50000));page=Math.floor(selected/N);render();
+}
+$('search').onsubmit=e=>{e.preventDefault();locate(Number($('position').value))};
+$('list').onclick=e=>{const tr=e.target.closest('tr');if(tr){const id=+tr.dataset.id;show(id);$('position').value=id*50000+1;render()}};
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>locate(+b.dataset.p));
+['filter','sort','supported'].forEach(k=>$(k).onchange=filter);
+$('reset').onclick=()=>locate(1);
+$('back').onclick=()=>{page--;show(view[page*N].Start/50000);render()};
+$('next').onclick=()=>{page++;show(view[page*N].Start/50000);render()};
+locate(14050001);
+
+</script></html>
